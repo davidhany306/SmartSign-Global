@@ -1,0 +1,11 @@
+tensorflow>=2.16,<2.21
+numpy>=1.26,<2.2
+pandas
+matplotlib
+seaborn
+scikit-learn
+Pillow
+kagglehub
+requests
+streamlit
+jupyter

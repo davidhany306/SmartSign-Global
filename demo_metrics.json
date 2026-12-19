@@ -1,0 +1,72 @@
+{
+  "training_images": 12306,
+  "validation_images": 2719,
+  "test_images": 2761,
+  "epochs": 8,
+  "test_accuracy": 0.9337196667873958,
+  "test_macro_f1": 0.923410058706375,
+  "dataset_images": 21849,
+  "classes": 44,
+  "samples": [
+    {
+      "actual": "Stop",
+      "predicted": "Stop",
+      "score": 0.9962616562843323
+    },
+    {
+      "actual": "Yield",
+      "predicted": "Yield",
+      "score": 0.9996547698974609
+    },
+    {
+      "actual": "No entry",
+      "predicted": "No entry",
+      "score": 0.9999454021453857
+    },
+    {
+      "actual": "Speed limit (value not read)",
+      "predicted": "Speed limit (value not read)",
+      "score": 0.43276309967041016
+    },
+    {
+      "actual": "Parking",
+      "predicted": "No parking",
+      "score": 0.6383671164512634
+    },
+    {
+      "actual": "Pedestrians crossing",
+      "predicted": "Traffic signals",
+      "score": 0.2847139537334442
+    },
+    {
+      "actual": "Road works",
+      "predicted": "Road works",
+      "score": 0.6128937602043152
+    },
+    {
+      "actual": "Keep right",
+      "predicted": "Keep right",
+      "score": 0.9992758631706238
+    },
+    {
+      "actual": "No left turn",
+      "predicted": "No left turn",
+      "score": 0.9999983310699463
+    },
+    {
+      "actual": "Roundabout mandatory",
+      "predicted": "Roundabout mandatory",
+      "score": 0.9999991655349731
+    },
+    {
+      "actual": "Children crossing",
+      "predicted": "Children crossing",
+      "score": 0.43972042202949524
+    },
+    {
+      "actual": "Traffic signals",
+      "predicted": "Traffic signals",
+      "score": 0.9659008979797363
+    }
+  ]
+}
