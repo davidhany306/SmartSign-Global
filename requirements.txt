@@ -1,4 +1,5 @@
-tensorflow>=2.16,<2.21
+
+tensorflow==2.20.0
 numpy>=1.26,<2.2
 pandas
 matplotlib
@@ -8,4 +9,3 @@ Pillow
 kagglehub
 requests
 streamlit
-jupyter
