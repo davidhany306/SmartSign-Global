@@ -1,5 +1,7 @@
 # SmartSign Global
 
+https://epsilonaiglobal.com/eg/en/
+
 Educational deep learning project for classification of **44 common international traffic sign types**.
 
 - **[Live GitHub Pages demo](https://davidhany306.github.io/SmartSign-Global/)** — upload and crop an image; the CNN runs entirely in your browser.
